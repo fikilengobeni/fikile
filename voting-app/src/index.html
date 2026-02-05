@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voting System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Voting System</h1>
+      <p>Cast your votes and see real-time results</p>
+
+      <div class="tabs">
+        <button class="tab active">Active Polls</button>
+        <button class="tab">Results</button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- Poll 1 -->
+      <div class="card">
+        <h2>
+          What's your favorite programming language?
+          <span class="voted">✔ Voted</span>
+        </h2>
+
+        <div class="option">
+          <div class="option-header">
+            <span>JavaScript / TypeScript</span>
+            <span>100% (1 vote)</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" style="width: 100%"></div>
+          </div>
+        </div>
+
+        <div class="option">
+          <div class="option-header">
+            <span>Python</span>
+            <span>0% (0 votes)</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="total">Total votes: 1</div>
+      </div>
+
+      <!-- Poll 2 -->
+      <div class="card">
+        <h2>
+          How do you prefer to work?
+          <span class="voted">✔ Voted</span>
+        </h2>
+
+        <div class="option">
+          <div class="option-header">
+            <span>Remote</span>
+            <span>0% (0 votes)</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill"></div>
+          </div>
+        </div>
+
+        <div class="option">
+          <div class="option-header">
+            <span>In-office</span>
+            <span>100% (1 vote)</span>
+          </div>
+          <div class="bar">
+            <div class="bar-fill" style="width: 100%"></div>
+          </div>
+        </div>
+
+        <div class="total">Total votes: 1</div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

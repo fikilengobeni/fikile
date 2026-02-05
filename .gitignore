@@ -1,0 +1,22 @@
+# Node modules
+node_modules/
+
+# SQLite database
+backend/voting.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled output
+/dist
+/build
+
+# VS Code settings
+.vscode/
